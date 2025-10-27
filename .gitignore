@@ -7,3 +7,5 @@ SvelteNova.novaextension/LICENSE
 SvelteNova.novaextension/Scripts/**/*
 SvelteNova.novaextension/Syntaxes/libtree-sitter-svelte.dylib
 .DS_Store
+.aider*
+log.md
