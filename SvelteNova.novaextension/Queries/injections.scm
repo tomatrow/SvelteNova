@@ -5,7 +5,7 @@
 			(attribute_name) @_attr_name
 		)*
 	)
-	(raw_text) @content
+	(raw_text) @injection.content
 	(#not-any-of? @_attr_name "lang")
-	(#set! language "javascript")
+	(#set! injection.language "javascript")
 )
