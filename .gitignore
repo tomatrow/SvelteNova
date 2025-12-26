@@ -9,3 +9,4 @@ SvelteNova.novaextension/Syntaxes/libtree-sitter-svelte.dylib
 .DS_Store
 .aider*
 log.md
+.nova
