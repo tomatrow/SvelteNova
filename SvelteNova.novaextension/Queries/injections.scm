@@ -57,3 +57,13 @@
 	(#not-any-of? @_attr_name "lang")
 	(#set! injection.language "css")
 )
+
+; Match inline style="" attributes as CSS
+((attribute
+	(attribute_name) @_attr_name
+	(quoted_attribute_value
+		(attribute_value) @injection.content
+	))
+	(#eq? @_attr_name "style")
+	(#set! injection.language "css")
+)
