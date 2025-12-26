@@ -8,6 +8,7 @@
   "private": false,
   "type": "module",
   "scripts": {
+    "install": "open SvelteNova.novaextension",
     "build:tree-sitter": "./build_scripts/build_parser.sh /Applications/Nova.app",
     "build:js": "rollup -c && cp README.md LICENSE CHANGELOG.md SvelteNova.novaextension && rm -rf SvelteNova.novaextension/node_modules",
     "build": "npm run build:tree-sitter && npm run build:js",
@@ -20,12 +21,12 @@
     "@types/nova-editor-node": "^5.1.4",
     "prettier": "^3.2.5",
     "rollup": "^4.9.6",
+    "svelte": "^5.43.2",
     "svelte-language-server": "^0.17.21",
     "tslib": "^2.6.2",
     "typescript": "^5.3.3"
   },
   "dependencies": {
     "nova-extension-utils": "^1.4.0"
-  },
-  "packageManager": "pnpm@9.15.9"
+  }
 }
