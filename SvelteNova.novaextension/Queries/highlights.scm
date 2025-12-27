@@ -83,6 +83,19 @@
   (attribute_value) @tag.attribute.value)
 
 ; -----------------------------------------------------------------------------
+; Svelte Attribute Directives
+; -----------------------------------------------------------------------------
+
+; Directive prefix (on, class, style, bind, use, transition, in, out, animate, let)
+(attribute_directive) @keyword.modifier
+
+; Pipe delimiter for modifiers
+"|" @keyword.operator
+
+; Event modifiers (preventDefault, stopPropagation, capture, once, passive, etc.)
+(attribute_modifier) @identifier.decorator
+
+; -----------------------------------------------------------------------------
 ; Svelte Block Sigils and Keywords
 ; -----------------------------------------------------------------------------
 
